@@ -31,12 +31,12 @@ Over the last few years Adam has attended College as a full time student and has
 
 
 **Licensing Information:**
-* Metrix RMG: (R)apid (M)etrics (G)enerator Version 1.0
-* Written and Coded by Adam Szablya
-* Project Started on:1/2/2015
-* Project Completed on: 3/16/2015
-* Metrix RMG Version 1.0 is freely usable and re-distributable
-* under the GNU General Public Licence version 3.
+Metrix RMG: (R)apid (M)etrics (G)enerator Version 1.0
+Written and Coded by Adam Szablya
+Project Started on:1/2/2015
+Project Completed on: 3/16/2015
+Metrix RMG Version 1.0 is freely usable and re-distributable
+under the GNU General Public Licence version 3.
 http://www.gnu.org/licenses/quick-guide-gplv3.html
 
 
@@ -142,9 +142,10 @@ Snapshots of working tool:
 
 
 
-## **Example Test Queries: **
-### **THIS WILL NOT WORK WITH SELECT ALL EVEN WITH “*” REMOVED FROM BLACKLISTING. **
+**Example Test Queries: **
+**THIS WILL NOT WORK WITH SELECT ALL EVEN WITH “*” REMOVED FROM BLACKLISTING. **
 **this works with associated X,Y axis queries like the following**
+
 `SELECT TOP 10 SA.OrderQty, SH.OrderDate`
 `AS OrderDate FROM Sales.SalesOrderDetail AS SA`
 `JOIN Sales.SalesOrderHeader AS SH`
