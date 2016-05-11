@@ -141,15 +141,19 @@ Snapshots of working tool:
 
 
 
+**THIS WILL NOT WORK WITH SELECT ALL**
+
+
+**this works with associated X,Y axis queries like the following**
+
 
 **Example Test Queries: **
-**THIS WILL NOT WORK WITH SELECT ALL**
-**this works with associated X,Y axis queries like the following**
 
 `SELECT TOP 10 SA.OrderQty, SH.OrderDate`
 `AS OrderDate FROM Sales.SalesOrderDetail AS SA`
 `JOIN Sales.SalesOrderHeader AS SH`
 `ON SA.SalesOrderID = SH.SalesOrderID ORDER BY SA.OrderQty DESC;`
+
 
 `SELECT SalesQuota, QuotaDate FROM Sales.SalesPersonQuotaHistory order by Quotadate desc;`
 
@@ -166,6 +170,8 @@ Snapshots of working tool:
 
 
 **lets try to destroy the database!**
+
+
 `DROP DATABASE AdventureWorks2012;`
 `DECLARE @sql varchar(1000); SET @sql = “TRUN” + “CATE TABLE Sales.SalesOrderDetail” ; EXEC (@sql)`
 
