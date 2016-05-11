@@ -30,14 +30,14 @@ project overview
 Over the last few years Adam has attended College as a full time student and has been working full time. He started his career working as a Mechanic at Honda, then Audi. After realizing he wanted more from life Adam went back to college and later landed an Internship at F5 Networks scripting and providing support to the product development lab. As the Internship came to a close, he landed a long term contract at Google where he provides internal tools development and linux systems administration.  Recently Adam implemented a resource tracking software that is heavily reliant on SQL. The tool described below is intended to add to the resource tracking system allowing for specific queried data to be pulled and viewed graphically however it can be used with any SQL database.
 
 
-# Licensing Information:
-# Metrix RMG: (R)apid (M)etrics (G)enerator Version 1.0
-# Written and Coded by Adam Szablya
-# Project Started on:1/2/2015
-# Project Completed on: 3/16/2015
-# Metrix RMG Version 1.0 is freely usable and re-distributable
-# under the GNU General Public Licence version 3.
-# http://www.gnu.org/licenses/quick-guide-gplv3.html
+**Licensing Information:**
+* Metrix RMG: (R)apid (M)etrics (G)enerator Version 1.0
+* Written and Coded by Adam Szablya
+* Project Started on:1/2/2015
+* Project Completed on: 3/16/2015
+* Metrix RMG Version 1.0 is freely usable and re-distributable
+* under the GNU General Public Licence version 3.
+http://www.gnu.org/licenses/quick-guide-gplv3.html
 
 
 Licence choice and reasoning:
