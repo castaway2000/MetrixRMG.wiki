@@ -143,7 +143,7 @@ Snapshots of working tool:
 
 
 **Example Test Queries: **
-**THIS WILL NOT WORK WITH SELECT ALL EVEN WITH “*” REMOVED FROM BLACKLISTING. **
+**THIS WILL NOT WORK WITH SELECT ALL**
 **this works with associated X,Y axis queries like the following**
 
 `SELECT TOP 10 SA.OrderQty, SH.OrderDate`
