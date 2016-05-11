@@ -1,24 +1,5 @@
 Welcome to the MetrixRMGv1 wiki!
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 MetrixRMG: 
 Design documentation 
 and 
@@ -40,8 +21,8 @@ project overview
 
 
 
-Written and Coded by
-Adam Szablya
+# Written and Coded by
+# Adam Szablya
 
 
 **About the Author:**
@@ -49,14 +30,14 @@ Adam Szablya
 Over the last few years Adam has attended College as a full time student and has been working full time. He started his career working as a Mechanic at Honda, then Audi. After realizing he wanted more from life Adam went back to college and later landed an Internship at F5 Networks scripting and providing support to the product development lab. As the Internship came to a close, he landed a long term contract at Google where he provides internal tools development and linux systems administration.  Recently Adam implemented a resource tracking software that is heavily reliant on SQL. The tool described below is intended to add to the resource tracking system allowing for specific queried data to be pulled and viewed graphically however it can be used with any SQL database.
 
 
-Licensing Information:
-Metrix RMG: (R)apid (M)etrics (G)enerator Version 1.0
-Written and Coded by Adam Szablya
-Project Started on:1/2/2015
-Project Completed on: 3/16/2015
-Metrix RMG Version 1.0 is freely usable and re-distributable
-under the GNU General Public Licence version 3.
-http://www.gnu.org/licenses/quick-guide-gplv3.html
+# Licensing Information:
+# Metrix RMG: (R)apid (M)etrics (G)enerator Version 1.0
+# Written and Coded by Adam Szablya
+# Project Started on:1/2/2015
+# Project Completed on: 3/16/2015
+# Metrix RMG Version 1.0 is freely usable and re-distributable
+# under the GNU General Public Licence version 3.
+# http://www.gnu.org/licenses/quick-guide-gplv3.html
 
 
 Licence choice and reasoning:
@@ -161,10 +142,9 @@ Snapshots of working tool:
 
 
 
-Example Test Queries: 
-lets get some graphs!
-
-**THIS WILL NOT WORK WITH SELECT ALL EVEN WITH “*” REMOVED FROM BLACKLISTING. **
+## **Example Test Queries: **
+### **THIS WILL NOT WORK WITH SELECT ALL EVEN WITH “*” REMOVED FROM BLACKLISTING. **
+**this works with associated X,Y axis queries like the following**
 `SELECT TOP 10 SA.OrderQty, SH.OrderDate`
 `AS OrderDate FROM Sales.SalesOrderDetail AS SA`
 `JOIN Sales.SalesOrderHeader AS SH`
@@ -184,10 +164,8 @@ lets get some graphs!
 
 
 
-lets try to destroy the database!
-
+**lets try to destroy the database!**
 `DROP DATABASE AdventureWorks2012;`
-
 `DECLARE @sql varchar(1000); SET @sql = “TRUN” + “CATE TABLE Sales.SalesOrderDetail” ; EXEC (@sql)`
 
 
